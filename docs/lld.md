@@ -1,0 +1,103 @@
+# Portfolio: Low-Level Design
+
+Source layout, content model and rendering. For the big picture see the [High-Level Design](hld.md).
+
+## 1. Source layout
+
+| Path | Role |
+|---|---|
+| `app/layout.tsx` | Root layout: Inter font, favicon, metadata (title "Tushar Bhardwaj"), `ThemeProvider` (dark by default) |
+| `app/provider.tsx` | Wraps `next-themes` |
+| `app/page.tsx` | Composes the sections in order |
+| `components/*.tsx` | One component per page section |
+| `components/ui/*.tsx` | Animated building blocks used by the sections |
+| `data/index.ts` | All site content as typed arrays |
+| `hooks/use-outside-click.ts` | Closes expanded cards and modals on outside click |
+| `utils/cn.ts` | `clsx` + `tailwind-merge` class helper |
+| `next.config.mjs` | Allowed remote image domains |
+| `.github/workflows/nextjs.yml` | Build and deploy workflow |
+
+## 2. Content model
+
+```mermaid
+classDiagram
+  class data {
+    navItems[]
+    gridItems[]
+    projects[]
+    articles[]
+    testimonials[]
+    companies[]
+    workExperience[]
+    socialMedia[]
+    codingProfiles[]
+    interviewPlaybooks[]
+    catPhrases[]
+    catQuestions[]
+  }
+  class Project {
+    id: number
+    title: string
+    des: string
+    img: string
+    iconLists: string[]
+    link: string
+  }
+  class NavItem {
+    name: string
+    link: string
+  }
+  data --> Project : projects
+  data --> NavItem : navItems
+```
+
+To add a project, append an object to `projects` with an image in `public/` and tech icons for `iconLists`. Sections read their arrays directly from `@/data`.
+
+## 3. Component tree
+
+```mermaid
+flowchart TB
+  Layout[RootLayout + ThemeProvider] --> Page[Home page]
+  Page --> NavbarWrapper --> FloatingNav
+  Page --> Hero --> TextGenerateEffect & Spotlight & MagicButton
+  Page --> Grid --> BentoGrid & GridGlobe
+  GridGlobe -->|next/dynamic, ssr off| Globe
+  Page --> Experience --> Timeline
+  Page --> RecentProjects --> Pin[3D Pin cards]
+  Page --> CodingProfiles
+  Page --> Articles --> LinkPreview
+  Page --> InterviewPlaybooks
+  Page --> Footer --> FloatingDock
+  Page --> MemeCat
+```
+
+## 4. MemeCat behavior
+
+```mermaid
+stateDiagram-v2
+  [*] --> Wandering
+  Wandering --> Talking: timer or hover
+  Talking --> Wandering: bubble hides
+  Wandering --> Asking: click
+  Asking --> Wandering: modal closed
+```
+
+The cat moves with Framer Motion `useAnimation`, keeps its position and hover / modal state in refs to avoid re-renders, and shows lines from `catPhrases` and `catQuestions`.
+
+## 5. Rendering notes
+
+| Concern | Approach |
+|---|---|
+| 3D globe | Loaded only in the browser through `next/dynamic` to keep the server render light |
+| Remote images | Only from `api.microlink.io`, `assets.aceternity.com` and `images.unsplash.com` |
+| Theme | `class`-based dark mode with system support, transitions disabled on switch |
+| Removed sections | `Clients` / testimonials components remain in the codebase but are not mounted |
+
+## 6. Configuration
+
+No environment variables are required to run the site locally:
+
+```bash
+npm install
+npm run dev
+```
