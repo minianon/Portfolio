@@ -57,7 +57,7 @@ This project showcases my skills, projects, and experience through an interactiv
 ## Live Demo
 
 You can view the live version of my portfolio website at:  
-[Visit my Portfolio 🌐↗](https://tusharbhardwaj.vercel.app/)
+[Visit my Portfolio 🌐↗](https://tushar.minianon.in/)
 
 **Portfolio & Code Walkthrough (Loom):**  
 [Watch the Full Walkthrough ↗](https://www.loom.com/share/382db90115bd48a9ac9c4c2e4d5bf5ff)
@@ -153,8 +153,10 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ## Connect with Me
 
-If you'd like to connect, feel free to reach out — [Click here](https://minianonlink.vercel.app/tusharbhardwaj)
+If you'd like to connect, feel free to reach out — [Click here](https://link.minianon.in/tusharbhardwaj)
+
+If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
 
 ---
 
-**[Visit Portfolio](https://tusharbhardwaj.vercel.app/)** | **[Submit Feedback](https://github.com/TuShArBhArDwA/Portfolio/issues)**
+**[Visit Portfolio](https://tushar.minianon.in/)** | **[Submit Feedback](https://github.com/TuShArBhArDwA/Portfolio/issues)**
