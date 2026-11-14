@@ -25,8 +25,8 @@ flowchart TB
   Grid --> Exp[Experience timeline]
   Exp --> Proj[Recent projects<br/>3D cards]
   Proj --> Code[Coding profiles]
-  Code --> Art[Articles]
-  Art --> Play[Interview playbooks]
+  Code --> Art[Articles<br/>draggable cards]
+  Art --> Play[Interview playbooks<br/>book flip]
   Play --> Foot[Footer + socials]
   Cat[MemeCat<br/>floating easter egg] -.-> Hero
 ```
@@ -35,12 +35,12 @@ flowchart TB
 
 | Component | Responsibility |
 |---|---|
-| `Hero` | Name, headline, typewriter / text effects, call to action |
+| `Hero` | Name, headline, spotlight effect, call to action |
 | `Grid` | Bento grid with an interactive 3D globe and quick facts |
 | `Experience` | Work history timeline |
 | `RecentProjects` | Project cards with tech icons and live links |
 | `CodingProfiles` | Links to competitive programming and developer profiles |
-| `Articles` | Published articles with previews |
+| `Articles` | Published articles as draggable cards |
 | `InterviewPlaybooks` | Interview-prep resources |
 | `MemeCat` | Animated cat that wanders the page and shows phrases and questions |
 | `components/ui/*` | Reusable animated UI (3D card, globe, timeline, floating dock, moving borders, spotlight…) |

@@ -58,16 +58,16 @@ To add a project, append an object to `projects` with an image in `public/` and 
 ```mermaid
 flowchart TB
   Layout[RootLayout + ThemeProvider] --> Page[Home page]
-  Page --> NavbarWrapper --> FloatingNav
-  Page --> Hero --> TextGenerateEffect & Spotlight & MagicButton
-  Page --> Grid --> BentoGrid & GridGlobe
-  GridGlobe -->|next/dynamic, ssr off| Globe
-  Page --> Experience --> Timeline
-  Page --> RecentProjects --> Pin[3D Pin cards]
-  Page --> CodingProfiles
-  Page --> Articles --> LinkPreview
-  Page --> InterviewPlaybooks
-  Page --> Footer --> FloatingDock
+  Page --> NavbarWrapper --> ResizableNavbar
+  Page --> Hero --> Spotlight & MagicButton
+  Page --> Grid --> BentoGrid --> GridGlobe
+  GridGlobe -->|next/dynamic, client only| Globe
+  Page --> Experience --> Timeline & LinkPreview
+  Page --> RecentProjects --> Card3D[3D card] & MovingBorder
+  Page --> CodingProfiles --> Compare
+  Page --> Articles --> DraggableCard
+  Page --> InterviewPlaybooks --> BookFlip
+  Page --> Footer --> MagicButton2[MagicButton] & LayoutTextFlip
   Page --> MemeCat
 ```
 
