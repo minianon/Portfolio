@@ -75,14 +75,20 @@ flowchart TB
 
 ```mermaid
 stateDiagram-v2
-  [*] --> Wandering
-  Wandering --> Talking: timer or hover
-  Talking --> Wandering: bubble hides
-  Wandering --> Asking: click
-  Asking --> Wandering: modal closed
+  [*] --> falling: page load
+  falling --> walking: lands
+  walking --> sitting: reaches its spot
+  sitting --> walking: rests, then roams again
+  walking --> waiting: mouse hover
+  sitting --> waiting: mouse hover
+  waiting --> walking: mouse leaves
+  walking --> QnA: click
+  sitting --> QnA: click
+  waiting --> QnA: click
+  QnA --> walking: modal closed
 ```
 
-The cat moves with Framer Motion `useAnimation`, keeps its position and hover / modal state in refs to avoid re-renders, and shows lines from `catPhrases` and `catQuestions`.
+The cat falls in on load, then roams using Framer Motion `useAnimation`. Every 7 seconds, while walking or sitting, it shows a random line from `catPhrases` in a bubble for 3 seconds. Clicking it opens a modal of expandable `catQuestions` (question + answer). Hover and modal flags are kept in refs so timers and animation callbacks always read the latest value.
 
 ## 5. Rendering notes
 
