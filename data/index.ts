@@ -73,7 +73,8 @@ export const projects = [
   {
     id: 11,
     title: "ShortlistMe",
-    des: "Transform your resume into a stunning portfolio in seconds. Free Forever.",
+    category: "Career & Professional Development",
+    des: "Turn a resume into a shareable portfolio with visitor analytics.",
     img: "/shortlistme.jpeg",
     iconLists: ["/next.svg", "/ts.svg", "/cloud.svg", "/vercel.png"],
     link: "http://shortlistme.site",
@@ -81,7 +82,8 @@ export const projects = [
   {
     id: 10,
     title: "AutoPress",
-    des: " Autonomous AI Editorial. Real Reporting. Independent Perspectives.",
+    category: "AI & Automation",
+    des: "An AI-powered editorial platform for generating articles.",
     img: "/autopress.jpeg",
     iconLists: ["/next.svg", "/ts.svg", "/css.jpeg", "/vercel.png"],
     link: "https://press.minianon.in",
@@ -89,7 +91,8 @@ export const projects = [
    {
     id: 1,
     title: "HireLens",
-    des: "AI-powered resume screening. Instantly rank candidates, spot skill gaps, and hire 10x faster.",
+    category: "Career & Professional Development",
+    des: "AI-assisted resume screening, candidate ranking and comparison.",
     img: "/hirelens.png",
     iconLists: ["/next.svg", "/ts.svg", "/cloud.svg", "/vercel.png"],
     link: "https://lens.minianon.in",
@@ -97,7 +100,8 @@ export const projects = [
    {
     id: 2,
     title: "MiniLink",
-    des: "Create your link-in-bio page in seconds. Free forever.",
+    category: "Creator & Developer Tools",
+    des: "A free, customizable link-in-bio page builder.",
     img: "/minilink.png",
     iconLists: ["/next.svg", "/ts.svg", "/cloud.svg", "/vercel.png"],
     link: "https://link.minianon.in",
@@ -105,7 +109,8 @@ export const projects = [
   {
     id: 3,
     title: "MiniMock",
-    des: "Instant chat, social media, and AI mockups. No data saved. No watermark. Easy to use.",
+    category: "Creator & Developer Tools",
+    des: "Watermark-free chat, social media and AI interface mockups.",
     img: "/minianonmock.jpg",
     iconLists: ["/next.svg", "/ts.svg", "/vercel.png"],
     link: "https://mock.minianon.in",
@@ -113,7 +118,8 @@ export const projects = [
   {
     id: 4,
     title: "Weaave",
-    des: "Build, connect, and deploy AI workflows visually — once you see it, you won’t go back",
+    category: "AI & Automation",
+    des: "Visual AI workflow builder with parallel execution and background processing.",
     img: "/weaave.jpg",
     iconLists: ["/next.svg", "/ts.svg", "/vercel.png"],
     link: "https://weaave.minianon.in",
@@ -122,7 +128,8 @@ export const projects = [
   {
     id: 5,
     title: "MiniRizz",
-    des: "Your AI Wingman for the digital age – never get left on read again",
+    category: "Other Projects",
+    des: "AI-powered suggestions for better replies.",
     img: "/minirizz.jpg",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg"],
     link: "https://rizz.minianon.in",
@@ -130,7 +137,8 @@ export const projects = [
   {
     id: 6,
     title: "PulseAI Prep",
-    des: "AI-driven interview preparation with mock interviews and feedback",
+    category: "Career & Professional Development",
+    des: "Voice-based mock interviews with AI feedback.",
     img: "/pulse.png",
     iconLists: ["/react.png", "/ts.svg", "/vercel.png"],
     link: "https://ai-interview-platform-pink.vercel.app/",
@@ -138,7 +146,8 @@ export const projects = [
   {
     id: 7,
     title: "AnonBeats",
-    des: "Personal, ad-free music player for uploading tracks, building playlists, and streaming",
+    category: "Other Projects",
+    des: "An ad-free music player for personal tracks and playlists.",
     img: "/beats.jpg",
     iconLists: ["/next.svg", "/ts.svg", "/vercel.png"],
     link: "https://beats.minianon.in",
@@ -146,7 +155,8 @@ export const projects = [
   {
     id: 8,
     title: "Canvas Editor",
-    des: "Minimal 2D canvas for ideas with instant cloud persistence",
+    category: "Creator & Developer Tools",
+    des: "A simple 2D canvas with cloud storage.",
     img: "/canvas.png",
     iconLists: ["/react.png", "/firebase.jpg", "/js.png", "/vercel.png"],
     link: "https://canvas.minianon.in",
@@ -154,7 +164,8 @@ export const projects = [
   {
     id: 9,
     title: "Maze Solver",
-    des: "An interactive maze generator and solver with multiple algorithms",
+    category: "Creator & Developer Tools",
+    des: "Interactive maze generation and solving with multiple algorithms.",
     img: "/path.png",
     iconLists: ["/js.png", "/css.jpeg", "/html.png", "/vercel.png"],
     link: "https://maze.minianon.in",
