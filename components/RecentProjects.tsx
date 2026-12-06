@@ -1,11 +1,10 @@
 "use client";
+import { FaLocationArrow } from "react-icons/fa6";
 import { projects } from "@/data";
 import { CardBody, CardContainer, CardItem } from "./ui/3d-card";
 import { Button } from "./ui/moving-border";
 import Link from "next/link";
 import Image from "next/image";
-
-const categories = ["AI & Automation", "Career & Professional Development", "Creator & Developer Tools", "Other Projects"];
 
 const RecentProjects = () => {
   return (
@@ -14,11 +13,8 @@ const RecentProjects = () => {
         A small selection of{" "}
         <span className="text-purple">recent projects</span>
       </h1>
-      {categories.map((category) => (
-        <section key={category} className="mt-10" aria-label={category}>
-          <h2 className="text-center text-xl font-semibold md:text-2xl">{category}</h2>
-          <div className="flex flex-wrap items-center justify-center p-4 gap-4 md:gap-x-10 md:gap-y-4 mt-2">
-        {projects.filter((item) => item.category === category).map((item) => (
+      <div className="flex flex-wrap items-center justify-center p-4 gap-4 md:gap-x-10 md:gap-y-4 mt-6">
+        {projects.map((item) => (
           <div
             key={item.id}
             className="lg:min-h-[28rem] h-auto flex items-center justify-center sm:w-96 w-[80vw]"
@@ -81,9 +77,7 @@ const RecentProjects = () => {
             </CardContainer>
           </div>
         ))}
-          </div>
-        </section>
-      ))}
+      </div>
       <div className="mt-16 flex justify-center w-full">
         <Link href="https://github.com/minianon" target="_blank">
           <Button
